@@ -8,7 +8,7 @@ body {
 
 /* Header styling */
 header {
-  background-color: #b30000; /* Thapar red */
+  background-color: #FF474D; /* Thapar red */
   color: white;
   padding: 20px;
   display: flex;
@@ -167,4 +167,5 @@ footer {
   input, select, button {
     font-size: 13px;
   }
+
 }
