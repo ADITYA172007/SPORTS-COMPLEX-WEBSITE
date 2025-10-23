@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TIET Sports Complex Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="TIET Logo" class="logo"/>
+    <h1>TIET Sports Complex Live Tracker</h1>
+  </header>
+
+  <section id="courts">
+    <h2>Outdoor Courts</h2>
+    <div class="court-grid" id="badminton"></div>
+    <div class="court-grid" id="tennis"></div>
+    <div class="court-grid" id="basketball"></div>
+    <div class="court-grid" id="volleyball"></div>
+  </section>
+
+  <section id="grounds">
+    <h2>Grounds & Facilities</h2>
+    <div class="facility" id="cricket"></div>
+    <div class="facility" id="football"></div>
+    <div class="facility" id="track"></div>
+    <div class="facility" id="swimming"></div>
+    <div class="facility" id="indoor-badminton"></div>
+  </section>
+
+  <section id="equipment">
+    <h2>🎒 Equipment Room Status</h2>
+    <ul id="equipment-list"></ul>
+  </section>
+
+  <section id="login-section">
+    <h2>🔐 Caretaker Login</h2>
+<form id="login-form" onsubmit="handleLogin(event)">      <input type="password" id="login-password" placeholder="Enter caretaker password" required />
+      <button type="submit">Login</button>
+      <p id="login-error" style="color: red;"></p>
+    </form>
+  </section>
+
+  <section id="caretaker-dashboard" style="display: none;">
+    <h2>🛠️ Caretaker Dashboard</h2>
+
+    <!-- Update Ground Status -->
+    <div>
+      <h3>Update Ground Status</h3>
+      <select id="ground-select">
+        <option value="cricket">Cricket</option>
+        <option value="football">Football</option>
+        <option value="track">Track</option>
+        <option value="swimming">Swimming</option>
+      </select>
+      <select id="ground-status">
+        <option value="open">Open</option>
+        <option value="closed">Closed</option>
+        <option value="maintenance">Under Maintenance</option>
+      </select>
+      <button onclick="updateGround()">Update Ground</button>
+    </div>
+
+    <!-- Update Equipment Inventory -->
+    <div style="margin-top: 20px;">
+      <h3>Update Equipment Inventory</h3>
+      <select id="equipment-name" required>
+        <option value="" disabled selected>Select equipment</option>
+        <option value="Basketball">Basketball</option>
+        <option value="Football">Football</option>
+        <option value="Badminton Racket">Badminton Racket</option>
+        <option value="Tennis Ball">Tennis Ball</option>
+        <option value="Cricket Bat">Cricket Bat</option>
+        <option value="Volleyball">Volleyball</option>
+        <option value="Swimming Goggles">Swimming Goggles</option>
+      </select>
+      <input type="number" id="equipment-count" placeholder="Quantity" required />
+      <button onclick="updateEquipment()">Update Equipment</button>
+    </div>
+
+    <!-- Update Player Count -->
+    <div style="margin-top: 20px;">
+      <h3>Update Player Count</h3>
+      <select id="player-location" required>
+        <option value="" disabled selected>Select court or ground</option>
+        <!-- Courts -->
+        <option value="badminton-court-1">Badminton Court 1</option>
+        <option value="badminton-court-2">Badminton Court 2</option>
+        <option value="badminton-court-3">Badminton Court 3</option>
+        <option value="badminton-court-4">Badminton Court 4</option>
+        <option value="tennis-court-1">Tennis Court 1</option>
+        <option value="tennis-court-2">Tennis Court 2</option>
+        <option value="basketball-court-1">Basketball Court 1</option>
+        <option value="basketball-court-2">Basketball Court 2</option>
+        <option value="volleyball-court-1">Volleyball Court 1</option>
+        <option value="volleyball-court-2">Volleyball Court 2</option>
+        <option value="indoor-badminton-court-1">Indoor Badminton Court 1</option>
+        <option value="indoor-badminton-court-2">Indoor Badminton Court 2</option>
+        <!-- Grounds -->
+        <option value="cricket">Cricket Ground</option>
+        <option value="football">Football Ground</option>
+        <option value="track">Track</option>
+        <option value="swimming">Swimming Pool</option>
+      </select>
+      <input type="number" id="player-count" placeholder="Number of players" required />
+      <button onclick="updatePlayerCount()">Update Players</button>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p>📍 TIET Sports Complex, Patiala</p>
+      <p>📞 Contact: <a href="tel:+911752123456">+91 1752 123456</a></p>
+      <p>📧 Email: <a href="mailto:sports@tiet.ac.in">sports@tiet.ac.in</a></p>
+      <p>🌐 Website: <a href="https://www.thapar.edu">www.thapar.edu</a></p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/thapar.edu" target="_blank">Instagram</a> |
+        <a href="https://www.facebook.com/thapar.edu" target="_blank">Facebook</a> |
+        <a href="https://www.linkedin.com/school/thapar-university/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>

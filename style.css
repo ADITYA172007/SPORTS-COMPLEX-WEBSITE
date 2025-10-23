@@ -1,0 +1,170 @@
+/* Base layout */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header styling */
+header {
+  background-color: #b30000; /* Thapar red */
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 15px;
+}
+
+h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+/* Section headings */
+h2 {
+  margin: 30px 20px 10px;
+  color: #0055aa;
+}
+
+/* Court and ground boxes */
+.court, .ground, .facility {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  min-height: 120px;
+  position: relative;
+}
+
+/* Dot container */
+.dot-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-height: 60px;
+  overflow-y: auto;
+  padding: 4px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fafafa;
+  margin-top: 8px;
+}
+
+/* Dots */
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot.occupied {
+  background-color: #e74c3c; /* red */
+}
+
+.dot.available {
+  background-color: #2ecc71; /* green */
+}
+
+/* Player count and ground status */
+.player-count {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.ground-status {
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 8px;
+  color: #333;
+}
+
+/* Equipment list */
+#equipment-list {
+  list-style: none;
+  padding-left: 20px;
+}
+
+#equipment-list li {
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  background-color: #eef;
+  border-radius: 4px;
+  border-left: 5px solid green;
+}
+
+/* Login and dashboard sections */
+#login-section, #caretaker-dashboard {
+  margin: 30px 20px;
+}
+
+input, select, button {
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+  font-size: 14px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Footer styling */
+footer {
+  background-color: #b30000; /* Thapar red */
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+.footer-content a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+.footer-content a:hover {
+  text-decoration: underline;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .dot-container {
+    max-height: 100px;
+  }
+
+  .court, .ground, .facility {
+    padding: 8px;
+  }
+
+  .player-count {
+    font-size: 12px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  input, select, button {
+    font-size: 13px;
+  }
+}
